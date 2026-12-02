@@ -1,7 +1,7 @@
 # Pinned for reproducible Humble image builds (no uv; plain pip).
 # Keep numpy on 1.x for ABI compatibility with apt ROS / OpenCV stacks.
 # rerun-sdk>=0.23 requires numpy>=2, which conflicts with that pin.
-numpy==1.26.4
+numpy==2.5.5
 rerun-sdk==0.43.2
 PyYAML==6.0.4
 opencv-python-headless==5.1.0.95
